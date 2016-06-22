@@ -1,0 +1,1 @@
+* http://wiki.opensemanticframework.org/index.php/Ontology_Best_Practices
