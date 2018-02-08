@@ -14,13 +14,14 @@ The following set of basic principles must be followed by any Semantic Science o
 1. Resources should be (to the extent possible) described through logical axioms that match their human readable descriptions. 
 
 ## Advanced Design Principles
-OntoClean is a methodology for analyzing ontologies based on formal, domain-independent properties of classes (OntoClean,OntoClean 2.0. These include 
+OntoClean is a methodology for analyzing ontologies based on formal, domain-independent properties of classes. These include:
 1. Identity: Identity criteria provides us with the information necessary to understand what attributes are necessary (and sufficient) for class membership such that we can compare two classes and determine whether they are the same or different. Identity criteria are inherited down the class hierarchy, whereas attributes that are non-identity are not. 
 1. Rigidity: A property is rigid if it is essential to all their instances. For example, the property of being a person, usually represented by the class Person, is essential for the lifetime of that person. In contrast, the property of being a student is non-rigid because an individual can become or stop being a member of that class, and hence this is not essential for all its individuals. If we treat time as a line, then there are ray and segment-like behaviours: 
 1. Semi-temporal rigidity: A property is semi-temporally rigid when it takes hold at some time forward. Consider the property of dead people: one is dead forever, but all dead people were once not dead. 
 1. Ephemeral rigidity: A property is ephemeral rigid if instances have this property for one finite and continuous period of time. For instance, the property of living people is that they come into existence for some finite period of time and go out of existence for the remainder of time. 
 1. Existential rigidity: A property is existentially rigid if in any possible world where an instance of that property exists, it instantiates the property. This is useful for characterizing properties exemplified by abstract entities that are arguably outside of time or that consider only single states of affairs and treat time, space, possibility as modalities. 
-1. Actuality: A property is actually rigid if the property only holds for actually existing entities (those located in space-time in this universe). 1. Unity: A property has unity if all individuals are wholes under the same relation. For example, Sand has unity, in that any arbitrary subsection are also of the same type. The same cannot be said of a Person. 
+1. Actuality: A property is actually rigid if the property only holds for actually existing entities (those located in space-time in this universe). 
+1. Unity: A property has unity if all individuals are wholes under the same relation. For example, Sand has unity, in that any arbitrary subsection are also of the same type. The same cannot be said of a Person. 
 1. Dependence: A property is dependent if each instance of it implies the existence of another entity. The property Student, for example, is dependent, since to be a student there must be a teacher; for every instance of student there is at least one instance of teacher.
 
 ##Linked Knowledge
