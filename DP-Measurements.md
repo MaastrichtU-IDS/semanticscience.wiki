@@ -36,3 +36,42 @@ Finally, we can represent the generation of a quantity as follows:
        and 'has attribute' some 'time interval' # the time at which the measuring took place 
        and 'has participant' some (object and 'has function' some 'to measure') # the device used to undertake the measurement, if any 
        and 'conforms to' some 'effective specification' # a the protocol followed, if any
+
+The measuring process above specifies that the output of the process is the creation of a quantity. However, qualitative testing using surveys or questionnaires may record textual or categorical selections. 
+
+     'filling a survey'
+     subClassOf
+     'process'
+     and 'has agent' some 'object'
+     and 'has target' some 'entity'
+     and 'has input' some (object and 'has function' some 'to record') # e.g. a survey
+     and 'has output' some 'information content entity' # e.g. a completed survey
+     
+Similarly, physician can use a number of tests including a mental health survey to make a diagnosis based on the signs and symptoms of a patient.  
+
+     'performing a cognitive test'
+     subClassOf 
+     'process'
+     and 'has agent' some 'trained expert'
+     and 'has target' some 'patient'
+     and 'has input' some 'cognitive test' # e.g. Montreal Cognitive Assessment (MoCA)
+     and 'has output' some 'cognitive test result' # e.g. a measurement with value of 22
+
+     'obtaining a diagnosis'
+     subClassOf
+     'process'
+     and 'has agent' some 'physician'
+     and 'has target' some 'patient'
+     and 'has input' some 'cognitive test result'  #e.g.  measurement value of 22
+     and 'has output some ('diagnosis' and 'is attribute of' some 'patient')
+
+     'diagnosis'
+     subClassOf
+     'information content entity'
+     and 'refers to' some 'mild cognitive impairment' 
+     and 'is attribute of' some patient
+     
+      
+
+
+
