@@ -71,7 +71,31 @@ Similarly, physician can use a number of tests including a mental health survey 
      and 'refers to' some 'mild cognitive impairment' 
      and 'is attribute of' some patient
      
-      
+Cognitive tests such as the [Montreal Cognitive Assessment](https://www.parkinsons.va.gov/resources/MOCA-Test-English.pdf) are composed of a set of questions, the answers of which are either written down (e.g. which animal is drawn?), drawn (draw an analog clock at a certain time), or vocalized and the ability to do so is recorded by the tester (e.g. read the list of digits and repeat in forward or backward order). Thus, it is important to be able to both express the test as a set of questions, and to capture the responses or observation.
+
+    'Montreal Cognitive Assessment'
+    subClassOf 
+    'document'
+    and 'has part' some "MOCA naming section"
+
+    "MOCA naming section"
+    subClassOf
+    'document section'
+     that 'has title' value "NAMING"
+     and 'has part' some ('drawing' that 'represents' some 'lion')
+     and 'is about' some ('function' that 'to name') e.g. # picture of lion
+ 
+    'MOCA naming section test result'
+    subClassOf
+    'answer'
+    that 'has value' value "lion"
+    and 'has attribute' some (
+     'score'
+     that 'has value' value "1"
+    )
+     
+
+     
 
 
 
