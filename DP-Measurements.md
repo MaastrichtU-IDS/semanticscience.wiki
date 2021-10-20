@@ -35,7 +35,7 @@ Finally, we can represent the generation of a quantity as follows:
        and 'has output' some 'quantity' # the measurement (see above) 
        and 'has attribute' some 'time interval' # the time at which the measuring took place 
        and 'has participant' some (object and 'has function' some 'to measure') # the device used to undertake the measurement, if any 
-       and 'conforms to' some 'effective specification' # a the protocol followed, if any
+       and 'is specified by' some 'effective specification' # a the protocol followed, if any
 
 The measuring process above specifies that the output of the process is the creation of a quantity. However, qualitative testing using surveys or questionnaires may record textual or categorical selections. 
 
